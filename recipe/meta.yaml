@@ -1,5 +1,5 @@
 {% set name = "openeo" %}
-{% set version = "0.53.0" %}
+{% set version = "0.55.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://github.com/Open-EO/openeo-python-client/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: fcbfb39c1b2455281b734f6a9d08d17b0121a075c6d2021612cc216e71289912
+  sha256: f810c55d1f29304e6306e20ad4d92e6da43e8402bf0d08c9902afb5cbdda4180
 #  git_url: https://github.com/Open-EO/openeo-python-client.git
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
   entry_points:
